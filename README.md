@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/whale.png" width="96" alt="" />
-
 # nickfu66
 
 **光学仿真 · 设计自动化 · AI 工具链**
